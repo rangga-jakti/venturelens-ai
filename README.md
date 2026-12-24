@@ -1,7 +1,7 @@
 # VentureLens AI 🔍
 
 > **Stop guessing. Start validating.**
-> AI-powered startup idea validation using real market data, LLM reasoning, and structured scoring — before you write a single line of code.
+> AI-powered startup idea validation using real market data, LLM reasoning, and structured scoring - before you write a single line of code.
 
 ![VentureLens AI](https://img.shields.io/badge/VentureLens-AI-blueviolet?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)
@@ -9,13 +9,14 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?style=for-the-badge&logo=postgresql)
 ![Docker](https://img.shields.io/badge/Docker-Container-blue?style=for-the-badge&logo=docker)
 
-**Live Demo → [venturelens.up.railway.app](https://venturelens.up.railway.app)**
+
+**Live Demo** → [venturelens.up.railway.app](https://venturelens.up.railway.app/)
 
 ---
 
 ## The Problem
 
-Most startups fail not because of bad execution — but because they build something nobody wants.
+Most startups fail not because of bad execution - but because they build something nobody wants.
 
 Founders spend months (and money) building products based on gut feeling, not data. By the time they realize there's no market, it's too late.
 
@@ -34,7 +35,7 @@ VentureLens AI gives you a **data-backed startup validation report in seconds**,
 ## Features
 
 ### 7-Dimension AI Analysis
-Every idea is evaluated across 7 factors and scored 0–100:
+Every idea is evaluated across 7 factors and scored 0-100:
 
 | Dimension | What it measures |
 |---|---|
@@ -80,7 +81,7 @@ Every idea is evaluated across 7 factors and scored 0–100:
 
 ### Production-Ready
 - Docker containerization
-- Railway deployment
+- Railway deployment configuration
 - WhiteNoise static file handling
 - Production-grade Django configuration
 - Privacy Policy & Terms of Service
